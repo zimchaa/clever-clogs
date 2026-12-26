@@ -1,0 +1,29 @@
+{
+  "name": "clever-clogs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server/index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server/index.js",
+    "bots": "node tools/bots.mjs",
+    "wiki": "node tools/fetch-wiki.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
+    "@fontsource/bagel-fat-one": "^6.0.0",
+    "flag-icons": "^7.10.0",
+    "qrcode": "^1.5.4",
+    "selfsigned": "^5.5.0",
+    "three": "^0.188.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "world-countries": "^5.1.0",
+    "ws": "^8.23.4"
+  },
+  "type": "module",
+  "private": true
+}

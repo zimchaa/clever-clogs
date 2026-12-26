@@ -1,0 +1,10 @@
+@font-face { font-family: 'Bagel Fat One'; src: url(/vendor/bagel/bagel-fat-one-latin-400-normal.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; src: url(/vendor/atkinson/atkinson-hyperlegible-next-latin-wght-normal.woff2) format('woff2'); font-weight: 200 800; font-display: swap; }
+:root { --ink: #0E1B4D; --delft: #1F3FA8; --deep: #16307F; --tile: #F6F9FF; --mist: #DCE6FB; --tulip: #FFC72E; --red: #E8402A; --grass: #2FB45A;
+  --display: 'Bagel Fat One', 'Arial Rounded MT Bold', sans-serif; --body: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font-family: var(--body); color: var(--ink); background: var(--delft); }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.05; }
+button, input { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
