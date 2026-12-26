@@ -30,13 +30,20 @@ waitForPort = 5000
 [workflows.workflow.metadata]
 outputType = "webview"
 
+[[workflows.workflow]]
+name = "Download photo questions"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npm run wiki -- \"${WIKI_CONTACT:?Add a secret called WIKI_CONTACT containing your email address, then run this again}\""
+
+[workflows.workflow.metadata]
+outputType = "console"
+
 [[ports]]
 localPort = 5000
 externalPort = 80
-
-[[ports]]
-localPort = 8099
-externalPort = 8099
 
 [deployment]
 deploymentTarget = "vm"
